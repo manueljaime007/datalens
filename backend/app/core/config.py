@@ -13,7 +13,7 @@ class Settings(BaseSettings):
         "http://localhost:4077",
         "http://localhost:8080",
         "http://127.0.0.1:3000",
-        "https://datalens-nu.vercel.app/"
+        "https://datalens-nu.vercel.app"
     ]
     
     max_upload_bytes: int = 5 * 1024 * 1024
